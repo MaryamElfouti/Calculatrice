@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="#F1F4F9">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#F1F4F9"
+        android:elevation="4dp"/>
+
+    <!-- Contenu de conversion -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Convertisseur de devises"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#263B5E"
+            android:gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Montant à convertir"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#263B5E"/>
+
+        <EditText
+            android:id="@+id/montant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrer le montant"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#64B5F6"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="De"
+            android:textStyle="bold"
+            android:textColor="#263B5E"/>
+
+        <Spinner
+            android:id="@+id/deviseDepart"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vers"
+            android:textStyle="bold"
+            android:textColor="#263B5E"/>
+
+        <Spinner
+            android:id="@+id/deviseArrivee"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/boutonConvertir"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Convertir"
+            android:textColor="#263B5E"
+            android:textStyle="bold"
+            android:backgroundTint="#64B5F6"/>
+
+        <TextView
+            android:id="@+id/resultatConversion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Résultat"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#263B5E"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

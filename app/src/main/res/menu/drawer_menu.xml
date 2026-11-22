@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/baseline_home_24"
+            android:title="Home" />
+
+        <item
+            android:id="@+id/nav_calculator"
+            android:icon="@drawable/baseline_calculate_24"
+            android:title="Calculator" />
+
+        <item
+            android:id="@+id/nav_dictionary"
+            android:icon="@drawable/baseline_menu_book_24"
+            android:title="Dictionary" />
+
+        <item
+            android:id="@+id/nav_chat"
+            android:icon="@drawable/baseline_chat_24"
+            android:title="Chat" />
+
+    </group>
+
+    <item android:title="Profile">
+        <menu>
+            <item
+                android:id="@+id/nav_login"
+                android:icon="@drawable/baseline_login_24"
+                android:title="Login" />
+        </menu>
+    </item>
+
+    <item android:title="communicate">
+        <menu>
+            <item
+                android:id="@+id/nav_share"
+                android:icon="@drawable/baseline_share_24"
+                android:title="Share" />
+
+            <item
+                android:id="@+id/nav_rate"
+                android:icon="@drawable/baseline_star_rate_24"
+                android:title="Rate Us" />
+        </menu>
+    </item>
+
+</menu>
