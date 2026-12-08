@@ -33,7 +33,7 @@ Cette application Android est une calculatrice multifonction. L'utilisateur s'au
 
 ### 3. Menu Drawer
 
-![Menu Drawer](./Screenshots/Menu%20Drawer.PNG)
+![Menu Drawer](./Screenshots/MenuDrawer.PNG)
 
 ### 4. Menu des calculatrices
 
@@ -41,11 +41,11 @@ Cette application Android est une calculatrice multifonction. L'utilisateur s'au
 
 ### 5. Calculatrice standard
 
-![Calculatrice Standard](./Screenshots/Calculatrice%20Standard.PNG)
+![Calculatrice Standard](./Screenshots/CalculatriceStandartEtMenu.PNG)
 
 ### 6. Calculatrice scientifique
 
-![Calcul scientifique](./Screenshots/calcul%20scientifique.PNG)
+![Calcul scientifique](./Screenshots/calculScientifique.PNG)
 
 ### 7. Convertisseur de devises
 
